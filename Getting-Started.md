@@ -13,7 +13,7 @@ metadata.push({ name: "creditNo", label:"Credit Number"});
 metadata.push({ name: "creditType", label:"Credit Type"});
 metadata.push({ name: "creditCode", label: "Credit Code"});
 ```
-* Than we need to construct our data array which contains data of the table. One thing you need to be careful about the structure of data. For a single row there is an data structure like below :  
+* Than we need to construct our data array which contains data of the table. One thing you need to be careful about the structure of data. For a single row there is a data structure like below :  
 ```JSON
 {id: 0,values: {"status":"Opened","creditNo":"10A3423","creditType":"RC", "creditCode":"A"}};
 ```
@@ -27,7 +27,7 @@ data.push({id: 1,values: {"status":"Closed","creditNo":"10A3422","creditType":"R
 data.push({id: 2,values: {"status":"Opened But Not Used","creditNo":"10A3429","creditType":"RC", "creditCode":"A"}});
 data.push({id: 3,values: {"status":"Opened","creditNo":"10A3444","creditType":"RC", "creditCode":"A"}});
 ``` 
-* Finally we have got our metadata and data arrays. Now if we want we can create a rowSettings array for adjusting css of rows, row hover style and row functions when we trigger an event such as 'click', 'dblclick' :  
+* Finally we have our metadata and data arrays. Now if we want we can create a rowSettings array for adjusting css of rows, row hover style and row functions when we trigger an event such as 'click', 'dblclick' :  
 ```js
 	function rowDblClicked(event) {
 		alert('dbl click occurred event data:'+event.data.values.creditNo);
