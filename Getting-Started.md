@@ -51,11 +51,11 @@ All attributes above are optional. You can give your css for an even row or an o
 	tablo.drawTable();
 ```	
 
-Above rcGrid is the id of the div which will host our table, metadata array is the array which holds column info, rowData is the real data which we want to show in our table, 'crmgrid' is the css class for our table, pageSize is the size of the one page and which enables pagination and finally rowSettings holds the css info and functions which would be called when a specified event occurs.
+Above rcGrid is the id of the div which will host our table, metadata array is the array which holds column info, rowData is the real data which we want to show in our table, 'coolgrid' is the css class for our table, pageSize is the size of the one page and which enables pagination and finally rowSettings holds the css info and functions which would be called when a specified event occurs.
 * you can use below css or create your own css to change look and feel of the table. To change the css of the paginator you need to create a css class with the [name of the table class] + 'Paginator'. For example my table's class was coolgrid so the name of the paginator class became **coolgridPaginator**
 ```css
 table.coolgrid { border-collapse: collapse; border: 1px solid #6287a5; width: 540px;}
-table.coolgrid td, table.crmgrid th { padding: 2px; border: 1px solid #6287a5; font-size: 9px;}
+table.coolgrid td, table.coolgrid th { padding: 2px; border: 1px solid #6287a5; font-size: 9px;}
 table.coolgrid th { background: #E5E5E5;  font-size: 10px;}
 tr. coolgridPaginator td{background: #ffffff; text-align: center; font-size: 10px;}
 ```	
